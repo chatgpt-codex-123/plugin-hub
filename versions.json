@@ -1,0 +1,20 @@
+[
+  {
+    "file": "woodfish-prism.zip",
+    "version": "1.0.1",
+    "note": "需 Woodfish 8.7 和 Node.js 22.12+。解压后按 README 安装，工坊同步可选。",
+    "sha256": "70800273da784ed52464b26680deaac994cd16fa79f63f14c47169fc286b7ef8"
+  },
+  {
+    "file": "gpt-context.zip",
+    "version": "1.2.0",
+    "note": "退出旧版，完整解压，运行 plugins/gpt-context/app/GPTContext.exe。",
+    "sha256": "e3c9532129bb46e0c4c5c69169d17e59cd6b67e814887af687995afe69feaf52"
+  },
+  {
+    "file": "cad-automation.zip",
+    "version": "SW 2.2.0 / AC 1.6.0",
+    "note": "需 Python 3.13 和对应 CAD 软件，按 README 配置。",
+    "sha256": "5d0c26bd8f56bf99a93644cec1599cc79c9b7a1482642d64552cd87d19c5e370"
+  }
+]
