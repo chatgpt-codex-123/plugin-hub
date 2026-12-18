@@ -7,6 +7,7 @@
 | [Woodfish Prism](https://github.com/chatgpt-codex-123/plugin-hub/releases/latest/download/woodfish-prism.zip) | 1.0.1 | 需 Woodfish 8.7 和 Node.js 22.12+。解压后按 README 安装，工坊同步可选。 |
 | [GPT Context](https://github.com/chatgpt-codex-123/plugin-hub/releases/latest/download/gpt-context.zip) | 1.2.0 | 退出旧版，完整解压，运行 plugins/gpt-context/app/GPTContext.exe。 |
 | [CAD Automation](https://github.com/chatgpt-codex-123/plugin-hub/releases/latest/download/cad-automation.zip) | SW 2.2.0 / AC 1.6.0 | 需 Python 3.13 和对应 CAD 软件，按 README 配置。 |
+| [BiliBridge](https://github.com/chatgpt-codex-123/plugin-hub/releases/latest/download/bilibridge.zip) | 1.0.0 | Windows 版 B 站视频助手。需 Node.js 22+ 和支持插件的 Codex CLI。完整解压后运行 Install.cmd，再运行 Login.cmd 用自己的 B 站账号扫码。 |
 
 可用 PowerShell 的 Get-FileHash 文件名.zip 核对 [SHA-256 校验值](./versions.json)。
 
